@@ -1,0 +1,6 @@
+# See https://github.com/github/gitignore/blob/main/Nextjs.gitignore
+node_modules/
+.next/
+out/
+dist/
+.env*.local
